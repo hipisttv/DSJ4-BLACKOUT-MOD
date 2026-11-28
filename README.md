@@ -2,7 +2,7 @@
 
 # DSJ4 BLACKOUT MOD
 
-Nieoficjalny mod do **Deluxe Ski Jump 4** (wersja gry 1.12.3): telewizyjny HUD z własnym edytorem, nowe menu
+Nieoficjalny mod do **Deluxe Ski Jump 4** (wersja gry 1.13.0; dla 1.12.3 - mod 1.3.5.1): telewizyjny HUD z własnym edytorem, nowe menu
 z obsługą gry online, własny styl lotu skoczków, zasady wiatru i belki jak w Pucharze Świata, własna tablica
 na belce, paczki tekstur z cyfrowymi bandami reklamowymi i rekordy życiowe. Każdą część włączasz i wyłączasz osobno w launcherze.
 
@@ -200,13 +200,14 @@ Zakładka **Tekstury** w launcherze:
 
 <p align="center"><img src="docs/images/launcher-wiatr.jpg" width="900" alt="Launcher - Wiatr i belka"></p>
 
-- **Siła wiatru** — zakres suwaka wiatru w ustawieniach treningu oraz najsłabszy i najsilniejszy losowy wiatr
-  w zawodach (w oryginale zakresy kończą się na 2,0 m/s).
+- **Siła wiatru** — zakres suwaków wiatru w ustawieniach treningu i *Własny wiatr* w ustawieniach zawodów oraz
+  najsłabszy i najsilniejszy losowy wiatr w zawodach, do 15 m/s (w oryginale zakresy kończą się na 2,0 m/s).
 - **Zmienny wiatr (zawody)** — siła waha się wokół wylosowanej przez grę (np. ±50%), opcjonalnie także
   kierunek (do ±180°). Każdy zawodnik dostaje nowe warunki, które od zielonego światła stoją — albo, z opcją
   *Warunki zmieniają się też w trakcie skoku*, wiatr zmienia się cały czas, także w locie.
 - **Przeliczniki FIS** — rekompensaty punktowe za wiatr i belkę liczone jak w Pucharze Świata oraz zielona
-  linia „do prowadzenia” z przelicznikami, na bieżąco.
+  linia „do prowadzenia” z przelicznikami, na bieżąco. Gra 1.13 ma własne przeliczniki - w launcherze wybierasz
+  *Przeliczniki moda* (przeliczniki gry wyłączone) albo *Przeliczniki gry*; custom HUD i TO BEAT obsługują oba.
 - **Zmiana belki** — dwa tryby: *Jury zmienia belkę* albo *Zmieniam belkę ręcznie (+ / -)*. Ręczna zmiana
   działa na żywo, także gdy zawodnik siedzi już na belce. Przeliczniki liczą się zawsze od oryginalnej belki serii.
 - **Jury** — belka wybrana na początek serii zostaje na całą serię i zmienia ją tylko jury, jak w Pucharze
