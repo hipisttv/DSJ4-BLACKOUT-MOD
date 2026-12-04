@@ -89,3 +89,10 @@ THE SOFTWARE.
 Roboto Condensed - Copyright 2011 The Roboto Project Authors.
 Czcionka udostępniona na licencji SIL Open Font License 1.1: https://openfontlicense.org
 ```
+
+## Zdjęcie skoczni w launcherze (CC BY-SA 4.0)
+
+Wielka Krokiew zimą — fot. Thepiterwayne, Wikimedia Commons
+(https://commons.wikimedia.org/wiki/File:Wielka_Krokiew_winter.JPG), licencja Creative Commons
+Uznanie autorstwa – Na tych samych warunkach 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
+Zmiany: przycięcie, zmniejszenie nasycenia i przyciemnienie w launcherze.

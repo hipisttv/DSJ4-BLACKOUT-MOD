@@ -2,9 +2,9 @@
 
 # DSJ4 BLACKOUT MOD
 
-Nieoficjalny mod do **Deluxe Ski Jump 4** (wersja gry 1.13.0; dla 1.12.3 - mod 1.3.5.1): telewizyjny HUD z własnym edytorem, nowe menu
+Nieoficjalny mod do **Deluxe Ski Jump 4** (wersja gry 1.13.1 i 1.13.0; dla 1.12.3 - mod 1.3.5.1): telewizyjny HUD z własnym edytorem, nowe menu
 z obsługą gry online, własny styl lotu skoczków, zasady wiatru i belki jak w Pucharze Świata, własna tablica
-na belce, paczki tekstur z cyfrowymi bandami reklamowymi i rekordy życiowe. Każdą część włączasz i wyłączasz osobno w launcherze.
+na belce, paczki tekstur z cyfrowymi bandami reklamowymi, intro wideo, rekordy życiowe i pełne statystyki zawodów. Każdą część włączasz i wyłączasz osobno w launcherze.
 
 Mod nie zawiera plików gry — potrzebna jest Twoja kopia DSJ4.
 
@@ -20,6 +20,8 @@ Mod nie zawiera plików gry — potrzebna jest Twoja kopia DSJ4.
 - [Tablica na belce](#tablica-na-belce)
 - [Tekstury i bandy reklamowe](#tekstury-i-bandy-reklamowe)
 - [Wiatr i belka](#wiatr-i-belka)
+- [Intro wideo](#intro-wideo)
+- [Statystyki](#statystyki)
 - [Rekordy i następny zawodnik](#rekordy-i-następny-zawodnik)
 - [Gra online](#gra-online)
 - [Licencja](#licencja)
@@ -58,10 +60,11 @@ Zakładka **Mod** włącza i wyłącza cały mod i każdą jego część osobno:
 | **Wygląd menu** | Funkcja eksperymentalna, domyślnie wyłączona: nowe menu, czcionka i tła ekranów (zakładka *Menu*). | od następnego ekranu gry |
 | **Styl lotu** | Własna sylwetka skoczków (zakładka *Styl lotu*). | od razu |
 | **Tablica na belce** | Własna grafika na tablicy przy belce (zakładka *Tablica na belce*). | od następnej skoczni |
+| **Intro wideo** | Własny film po wczytaniu skoczni (zakładka *Intro*). | od następnej skoczni |
 | **Wiatr i belka – przeliczniki** | Zmienny wiatr, przeliczniki, jury albo ręczna zmiana belki, korytarz (zakładka *Wiatr i belka*). | od następnego skoku |
 | **Rekordy i następny zawodnik** | Rekordy życiowe skoczków i następny zawodnik — dane dla HUD-u. | po ponownym uruchomieniu gry |
 
-Stąd uruchomisz też grę, edytor HUD i otworzysz folder moda. W trakcie gry online przełączniki stylu lotu
+Wszystko mieści się na jednym ekranie — stąd uruchomisz też grę, edytor HUD i otworzysz folder moda. W trakcie gry online przełączniki stylu lotu
 oraz wiatru i belki są zablokowane (patrz [Gra online](#gra-online)).
 
 **Aktualizacje.** Launcher przy starcie sprawdza, czy na GitHubie jest nowsza wersja moda, i pokazuje pasek
@@ -166,6 +169,9 @@ z gry (model mod wypakowuje przy pierwszym uruchomieniu gry).
   biodra przód / tył, pochylenie tułowia, głowa.
 - **Ręce** — odsunięcie od ciała, do przodu / do tyłu, zgięcie łokcia; zaawansowane obroty stawów.
 - **Przejścia** — czas przejścia przy wybiciu i lądowaniu; *Odtwórz skok* pokazuje styl na nagranym skoku.
+- **Belka, odepchnięcie i cieszynki (beta)** — pozycja na belce, odepchnięcie z płynnym przejściem w najazd i cieszynki
+  po lądowaniu z wyborem, kiedy się pojawiają (np. po zwycięstwie albo rekordzie).
+- **Cofanie zmian** — *Ctrl+Z* / *Ctrl+Y*; gotowy szablon pozycji jako punkt wyjścia.
 - **Strój na podglądzie** — model skoczka w teksturach stroju z Dokumentów (folder Dokumentów można wskazać),
   z osobnym strojem dla każdej części i zmianą kolorów części jak w grze.
 
@@ -182,7 +188,9 @@ są dziurami), ustawiasz jej szerokość, wysokość nad belką, grubość, kolo
 - **Tablica cyfrowa** — przód tablicy zmienia się jak ekran LED: klatki z kilku obrazków albo z GIF-a,
   z ustawionym czasem jednej klatki.
 - **Warstwy (efekt 3D)** — do 6 obrazków przed tablicą, każdy z własnym odstępem od tablicy, grubością
-  i kolorem boków (obrazki na tym samym płótnie co obrazek główny).
+  i kolorem boków (obrazki na tym samym płótnie co obrazek główny); każdą warstwę można przesunąć, obrócić
+  i przeskalować.
+- **Podgląd 3D** — tablica z belką do obracania myszą, zmiany widać od razu.
 
 ## Tekstury i bandy reklamowe
 
@@ -227,6 +235,30 @@ nie zmienia punktów ani decyzji jury.
 Kierunek wiatru względem skoku mod liczy z ustawienia nart skoczka — zmiana kamery niczego nie zmienia.
 Wyłączona karta *Wiatr i belka* = wiatr dokładnie jak w oryginalnej grze. W treningu i online jury i korytarz
 są wyłączone.
+
+## Intro wideo
+
+Własny film MP4 (np. czołówka turnieju) odtwarzany po wczytaniu skoczni, zanim gra pokaże listę startową.
+Film i głośność wybierasz w zakładce **Intro**, a włączasz na stronie głównej launchera. Pominięcie:
+**spacja przytrzymana 2 sekundy** (podpowiedź w lewym dolnym rogu); inne klawisze w trakcie filmu nie działają.
+
+## Statystyki
+
+Zakładka **Statystyki** w launcherze to historia Twoich zawodów:
+
+- **Bazy danych po save'ach** — mod rozpoznaje, który save grasz, i zapisuje konkursy do jego bazy. Zapis gry
+  pod nową nazwą (np. kolejny sezon) trafia do tej samej bazy, więc różne „uniwersa” z innymi zawodnikami
+  się nie mieszają. Bazy można łączyć, zmieniać im nazwy i ręcznie przypisywać save'y.
+- **Zapis konkursów** — po każdym konkursie offline (indywidualnym, drużynowym, duetach) mod sam zapisuje
+  pełne wyniki serii i kwalifikacje, także gdy pomijasz skoki komputera.
+- **Przegląd sezonu, konkursy z podium i klasyfikacje** (Puchar Świata, loty, Grand Prix, turnieje,
+  Puchar Narodów — stan prosto z gry) z wykresami.
+- **Profile skoczków** — wykres miejsc, medale z igrzysk i mistrzostw, klasyfikacje końcowe, wszystkie wyniki,
+  własne zdjęcie i opis.
+- **Rodzaje imprez** (igrzyska, mistrzostwa świata, mistrzostwa w lotach, turnieje...) rozpoznawane po nazwie
+  cyklu, z możliwością ręcznej zmiany.
+- **Porównanie dwóch skoczków, narody z flagami, skocznie z rekordami.**
+- **Import** starszych wyników zapisanych w grze do `.txt` (folder `Stats` albo dowolny), z przypisaniem do imprezy.
 
 ## Rekordy i następny zawodnik
 
