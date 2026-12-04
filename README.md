@@ -251,10 +251,13 @@ Zakładka **Statystyki** w launcherze to historia Twoich zawodów:
   się nie mieszają. Bazy można łączyć, zmieniać im nazwy i ręcznie przypisywać save'y.
 - **Zapis konkursów** — po każdym konkursie offline (indywidualnym, drużynowym, duetach) mod sam zapisuje
   pełne wyniki serii i kwalifikacje, także gdy pomijasz skoki komputera.
-- **Przegląd sezonu, konkursy z podium i klasyfikacje** (Puchar Świata, loty, Grand Prix, turnieje,
-  Puchar Narodów — stan prosto z gry) z wykresami.
-- **Profile skoczków** — wykres miejsc, medale z igrzysk i mistrzostw, klasyfikacje końcowe, wszystkie wyniki,
-  własne zdjęcie i opis.
+- **Przegląd sezonu** — kalendarz z podium każdego konkursu, liderzy klasyfikacji (Puchar Świata, loty, Grand Prix,
+  turnieje, Puchar Narodów — stan prosto z gry), rekordy sezonu i forma czołówki na wykresie.
+- **Profile skoczków** — wykres miejsc, sezon po sezonie, serie i forma, najlepsze skocznie, medale z igrzysk
+  i mistrzostw, klasyfikacje końcowe, starty drużynowe, wszystkie wyniki, własne zdjęcie i opis.
+- **Rekordy** — najdłuższe skoki, najwyższe noty, serie zwycięstw, najwięcej zwycięstw i podiów, najmłodsi
+  i najstarsi zwycięzcy; przy konkursie rekord skoczni i poprzednia edycja.
+- **Wyszukiwarka** zawodników i skoczni oraz **eksport tabel do CSV** (Excel).
 - **Rodzaje imprez** (igrzyska, mistrzostwa świata, mistrzostwa w lotach, turnieje...) rozpoznawane po nazwie
   cyklu, z możliwością ręcznej zmiany.
 - **Porównanie dwóch skoczków, narody z flagami, skocznie z rekordami.**
