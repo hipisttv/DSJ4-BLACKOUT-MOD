@@ -94,17 +94,28 @@ Jeśli projekt nie ma żadnych elementów dla danego trybu i serii, w grze zosta
 
 - teksty z danymi z gry: zawodnik, kraj, numer, odległość, punkty, miejsce, belka, prędkość, skocznia, wynik
   „to beat” (do prowadzenia, także na bieżąco z przelicznikami), rekordy, następny zawodnik i wiele innych;
-- grafiki PNG, prostokąty i kształty z zaokrągleniami, gradientami i obrysem;
+- grafiki PNG, JPG i SVG, animacje GIF i filmy MP4, prostokąty i kształty z zaokrągleniami, gradientami i obrysem;
 - flagi zawodnika, drużyny i sędziów, portrety skoczków (`HUD\<projekt>\portraits\Imię NAZWISKO.png`);
 - światła startowe (jedno światło zmieniające kolor albo trzy osobne);
 - wiatr: strzałka, strzałka 3D i płynące smugi z innym kolorem, gdy wiatr wychodzi poza korytarz (przy włączonym
-  korytarzu wiatru);
+  korytarzu wiatru); smugi mogą być też własnym PNG albo filmem MP4 / GIF;
 - noty sędziów z krajami — odrzucona najwyższa i najniższa nota może być przekreślona albo przygaszona;
 - nota skoczka (punkty tego skoku) i nota drużyny (suma drużyny w konkursie) — także w drużynówkach;
 - **Next 5** — pięciu kolejnych zawodników z listy startowej, i **TOP5** — bieżąca klasyfikacja konkursu
   (zawodnicy albo drużyny z punktami), jako gotowe elementy w *+ Dodaj element*;
 - elementy widoczne tylko przy dodatnim, ujemnym albo zerowym przeliczniku (wiatr 0.0 i belka bez zmiany) —
   projekt bez elementów „przy zerowym” pokazuje przy 0.0 te „przy dodatnim”.
+
+**Teksty** — odstęp między literami, wielkość liter dla całego tekstu albo każdego wyrazu osobno („Pierwsza Wielka”),
+pogrubienie wybranych wyrazów i skróty imienia i nazwiska zawodnika (np. „K. STOCH”, „Kamil S.”, samo nazwisko —
+a z „Pierwsza Wielka” „K. Stoch”).
+
+**Grupy** — zaznaczone elementy łączysz w grupę (*Grupuj*, Ctrl+G), która przesuwa się i skaluje razem.
+Grupę możesz zapisać w **Moich grupach** (razem z grafikami) i wstawiać do każdego projektu przez
+*+ Dodaj element → Moje grupy*.
+
+**Podgląd zawodnika** — strzałki *Zawodnik* na pasku sceny przełączają podgląd między zawodnikami ze zdjęciami
+w folderze `portraits` projektu, żeby zobaczyć HUD z każdym portretem.
 
 TOP5 i nota drużyny biorą punkty z klasyfikacji gry, więc obejmują też zawodników sterowanych przez komputer.
 Każdy element można **obrócić** (pole *Obrót* w sekcji *Pozycja i rozmiar*) — tekst w elemencie obraca się
@@ -261,7 +272,13 @@ Zakładka **Statystyki** w launcherze to historia Twoich zawodów:
 - **Rodzaje imprez** (igrzyska, mistrzostwa świata, mistrzostwa w lotach, turnieje...) rozpoznawane po nazwie
   cyklu, z możliwością ręcznej zmiany.
 - **Porównanie dwóch skoczków, narody z flagami, skocznie z rekordami.**
-- **Import** starszych wyników zapisanych w grze do `.txt` (folder `Stats` albo dowolny), z przypisaniem do imprezy.
+- **Klasyfikacje** liczone jak w grze albo według punktów Pucharu Świata, sumy not lub jako klasyfikacja medalowa;
+  własne klasyfikacje wiekowe (U19, U21, U23...) i podgląd kwalifikacji.
+- **Własne sezony** (po save'ach albo zakresie dat) i daty konkursów z kalendarza gry, z możliwością zmiany.
+- **Ten sam zawodnik** — dopiski w nazwie (znaki `& @ / \ $`, U21) nie tworzą osobnego profilu; zawodnika z inną
+  nazwą lub krajem połączysz z jego profilem.
+- **Import** starszych wyników i klasyfikacji zapisanych w grze do `.txt` (po polsku i po angielsku, folder `Stats`
+  albo dowolny), z przypisaniem do imprezy i datą zawodów. Mod czyta kopię plików — folder `Stats` zostaje nietknięty.
 
 ## Rekordy i następny zawodnik
 
