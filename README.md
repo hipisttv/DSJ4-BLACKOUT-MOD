@@ -2,6 +2,11 @@
 
 # DSJ4 BLACKOUT MOD
 
+> [!WARNING]
+> ## ⚠️ Wersja gry: 1.13.1
+> **DSJ4 BLACKOUT MOD 1.6.0 na pewno działa na grze w wersji 1.13.1.**
+> **Na wersji 1.13.2 mod nie był jeszcze testowany** — może działać niepoprawnie albo wcale. Jeśli masz 1.13.2, poczekaj na informację o zgodności.
+
 Nieoficjalny mod do **Deluxe Ski Jump 4** (wersja gry 1.13.1 i 1.13.0; dla 1.12.3 - mod 1.3.5.1): telewizyjny HUD z własnym edytorem, nowe menu
 z obsługą gry online, własny styl lotu skoczków, zasady wiatru i belki jak w Pucharze Świata, własna tablica
 na belce, paczki tekstur z cyfrowymi bandami reklamowymi, intro wideo, rekordy życiowe i pełne statystyki zawodów. Każdą część włączasz i wyłączasz osobno w launcherze.
