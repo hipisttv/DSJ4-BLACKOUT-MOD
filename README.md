@@ -2,14 +2,15 @@
 
 # DSJ4 BLACKOUT MOD
 
-> [!WARNING]
-> ## ⚠️ Wersja gry: 1.13.1
-> **DSJ4 BLACKOUT MOD 1.6.0 na pewno działa na grze w wersji 1.13.1.**
-> **Na wersji 1.13.2 mod nie był jeszcze testowany** — może działać niepoprawnie albo wcale. Jeśli masz 1.13.2, poczekaj na informację o zgodności.
+> [!IMPORTANT]
+> # ✅ Działa na grze 1.13.2 i 1.13.1
+> **DSJ4 BLACKOUT MOD 1.7.0 działa zarówno na najnowszej wersji gry 1.13.2, jak i na 1.13.1.**
+> Nie musisz nic zmieniać ani cofać gry — zainstaluj mod na tej wersji, którą masz.
 
-Nieoficjalny mod do **Deluxe Ski Jump 4** (wersja gry 1.13.1 i 1.13.0; dla 1.12.3 - mod 1.3.5.1): telewizyjny HUD z własnym edytorem, nowe menu
+Nieoficjalny mod do **Deluxe Ski Jump 4** (wersja gry 1.13.2, 1.13.1 i 1.13.0; dla 1.12.3 - mod 1.3.5.1): telewizyjny HUD z własnym edytorem, nowe menu
 z obsługą gry online, własny styl lotu skoczków, zasady wiatru i belki jak w Pucharze Świata, własna tablica
-na belce, paczki tekstur z cyfrowymi bandami reklamowymi, intro wideo, rekordy życiowe i pełne statystyki zawodów. Każdą część włączasz i wyłączasz osobno w launcherze.
+na belce, paczki tekstur z cyfrowymi bandami reklamowymi, intro wideo, powtórka TV i kamera swobodna, komentarz dźwiękowy,
+rekordy życiowe i pełne statystyki zawodów. Każdą część włączasz i wyłączasz osobno w launcherze.
 
 Mod nie zawiera plików gry — potrzebna jest Twoja kopia DSJ4.
 
@@ -26,6 +27,9 @@ Mod nie zawiera plików gry — potrzebna jest Twoja kopia DSJ4.
 - [Tekstury i bandy reklamowe](#tekstury-i-bandy-reklamowe)
 - [Wiatr i belka](#wiatr-i-belka)
 - [Intro wideo](#intro-wideo)
+- [Kamera i powtórka](#kamera-i-powtórka)
+- [Tryb nauki](#tryb-nauki)
+- [Dźwięki](#dźwięki)
 - [Statystyki](#statystyki)
 - [Rekordy i następny zawodnik](#rekordy-i-następny-zawodnik)
 - [Gra online](#gra-online)
@@ -258,7 +262,36 @@ Własny film MP4 (np. czołówka turnieju) odtwarzany po wczytaniu skoczni, zani
 Film i głośność wybierasz w zakładce **Intro**, a włączasz na stronie głównej launchera. Pominięcie:
 **spacja przytrzymana 2 sekundy** (podpowiedź w lewym dolnym rogu); inne klawisze w trakcie filmu nie działają.
 
+**Kalendarz intro**: w zakładce *Intro* utworzysz kalendarz i do każdej skoczni przypiszesz inne intro (albo żadne).
+Skocznie dodasz z Dokumentów gry albo wczytasz z kalendarza gry.
+
+## Kamera i powtórka
+
+Funkcje eksperymentalne, ustawiane w zakładce **Kamera** i włączane w kafelku *Kamera i powtórka* na stronie głównej.
+W grze online wszystkie są wyłączone.
+
+- **Powtórka TV po skoku** — ujęcia realizatora, zwolnienia i przejścia (czerń, przenikanie, przesunięcie, błysk,
+  logo albo własny stinger z PNG / GIF / MP4). Pominięcie: spacja albo lewy przycisk myszy.
+- **Prezentacja przed serią / podsumowanie po serii** — przelot kamery nad skocznią z planszą.
+- **Kamera swobodna** — `F8`; WASD, mysz, Q / E w górę i w dół, kółko myszy zmienia prędkość.
+- **Chodzenie po skoczni** (z oczu albo z trzeciej osoby) i **wejście na belkę** przed skokiem.
+- **Po skoku** zawodnik odpina narty, bierze je na bark i schodzi.
+
+W edytorze HUD sceny *Prezentacje* i *Powtórka TV* mają własne elementy na ekranie.
+
+## Tryb nauki
+
+Ślad lotu: tor skoku na powtórce i „duchy” — najdłuższy skok dnia i rekord skoczni. Bez gry online.
+
+## Dźwięki
+
+Komentarz dźwiękowy do zdarzeń skoku (folder `DSJ4Mod\Dzwieki\Komentarz\<zdarzenie>` — mod losuje jedno z nagrań),
+pętle tła na skoczni, reakcje publiczności zależne od skoku i własna muzyka w menu gry.
+
 ## Statystyki
+
+**Wymiary skoczków** (zakładka *Statystyki → Wymiary*): wzrost, waga i płeć zawodnika, długość nart wg przepisów FIS.
+Mod skaluje model skoczka do jego wzrostu — tylko wygląd, bez wpływu na odległość i bez gry online.
 
 Zakładka **Statystyki** w launcherze to historia Twoich zawodów:
 
