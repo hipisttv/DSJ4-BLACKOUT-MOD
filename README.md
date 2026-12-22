@@ -4,7 +4,7 @@
 
 > [!IMPORTANT]
 > # ✅ Działa na grze 1.13.2 i 1.13.1
-> **DSJ4 BLACKOUT MOD 1.7.0 działa zarówno na najnowszej wersji gry 1.13.2, jak i na 1.13.1.**
+> **DSJ4 BLACKOUT MOD 1.7.1 działa zarówno na najnowszej wersji gry 1.13.2, jak i na 1.13.1.**
 > Nie musisz nic zmieniać ani cofać gry — zainstaluj mod na tej wersji, którą masz.
 
 Nieoficjalny mod do **Deluxe Ski Jump 4** (wersja gry 1.13.2, 1.13.1 i 1.13.0; dla 1.12.3 - mod 1.3.5.1): telewizyjny HUD z własnym edytorem, nowe menu
@@ -271,10 +271,11 @@ Funkcje eksperymentalne, ustawiane w zakładce **Kamera** i włączane w kafelku
 W grze online wszystkie są wyłączone.
 
 - **Powtórka TV po skoku** — ujęcia realizatora, zwolnienia i przejścia (czerń, przenikanie, przesunięcie, błysk,
-  logo albo własny stinger z PNG / GIF / MP4). Pominięcie: spacja albo lewy przycisk myszy.
+  logo albo własny stinger z PNG / GIF / MP4). Pominięcie: spacja, Esc albo lewy przycisk myszy.
+  Mod nagrywa Twój skok, więc powtórka pokazuje dokładnie to, co na skoczni.
 - **Prezentacja przed serią / podsumowanie po serii** — przelot kamery nad skocznią z planszą.
-- **Kamera swobodna** — `F8`; WASD, mysz, Q / E w górę i w dół, kółko myszy zmienia prędkość.
-- **Chodzenie po skoczni** (z oczu albo z trzeciej osoby) i **wejście na belkę** przed skokiem.
+- **Kamera swobodna** — `F8` (klawisz do zmiany); WASD, mysz, Q / E w górę i w dół, kółko myszy zmienia prędkość.
+- **Chodzenie po skoczni** (z oczu albo z trzeciej osoby, `F9`, klawisz do zmiany; `H` chowa ściągę ze sterowaniem) i **wejście na belkę** przed skokiem.
 - **Po skoku** zawodnik odpina narty, bierze je na bark i schodzi.
 
 W edytorze HUD sceny *Prezentacje* i *Powtórka TV* mają własne elementy na ekranie.
