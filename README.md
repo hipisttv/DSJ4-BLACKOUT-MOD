@@ -4,13 +4,16 @@
 
 > [!IMPORTANT]
 > # ✅ Działa na grze 1.13.2 i 1.13.1
-> **DSJ4 BLACKOUT MOD 1.7.1.1 działa zarówno na najnowszej wersji gry 1.13.2, jak i na 1.13.1.**
+> **DSJ4 BLACKOUT MOD 1.7.2 działa zarówno na najnowszej wersji gry 1.13.2, jak i na 1.13.1.**
 > Nie musisz nic zmieniać ani cofać gry — zainstaluj mod na tej wersji, którą masz.
 
-Nieoficjalny mod do **Deluxe Ski Jump 4** (wersja gry 1.13.2, 1.13.1 i 1.13.0; dla 1.12.3 - mod 1.3.5.1): telewizyjny HUD z własnym edytorem, nowe menu
-z obsługą gry online, własny styl lotu skoczków, zasady wiatru i belki jak w Pucharze Świata, własna tablica
+Nieoficjalny mod do **Deluxe Ski Jump 4** (wersja gry 1.13.2, 1.13.1 i 1.13.0; dla 1.12.3 - mod 1.3.5.1): telewizyjny HUD z własnym edytorem, nowe menu,
+własny styl lotu skoczków, zasady wiatru i belki jak w Pucharze Świata, własna tablica
 na belce, paczki tekstur z cyfrowymi bandami reklamowymi, intro wideo, powtórka TV i kamera swobodna, komentarz dźwiękowy,
 rekordy życiowe i pełne statystyki zawodów. Każdą część włączasz i wyłączasz osobno w launcherze.
+
+> [!WARNING]
+> **Od wersji 1.7.2 z włączonym modem gra nie ma trybu online** (szczegóły: [Gra online](#gra-online)).
 
 Mod nie zawiera plików gry — potrzebna jest Twoja kopia DSJ4.
 
@@ -73,8 +76,8 @@ Zakładka **Mod** włącza i wyłącza cały mod i każdą jego część osobno:
 | **Wiatr i belka – przeliczniki** | Zmienny wiatr, przeliczniki, jury albo ręczna zmiana belki, korytarz (zakładka *Wiatr i belka*). | od następnego skoku |
 | **Rekordy i następny zawodnik** | Rekordy życiowe skoczków i następny zawodnik — dane dla HUD-u. | po ponownym uruchomieniu gry |
 
-Wszystko mieści się na jednym ekranie — stąd uruchomisz też grę, edytor HUD i otworzysz folder moda. W trakcie gry online przełączniki stylu lotu
-oraz wiatru i belki są zablokowane (patrz [Gra online](#gra-online)).
+Wszystko mieści się na jednym ekranie — stąd uruchomisz też grę, edytor HUD i otworzysz folder moda. Z włączonym modem
+gra nie ma trybu online (patrz [Gra online](#gra-online)).
 
 **Aktualizacje.** Launcher przy starcie sprawdza, czy na GitHubie jest nowsza wersja moda. Od wersji 1.7.1.1 aktualizacja
 jest wymagana: launcher poprosi o nią przed dalszym używaniem, a do tego czasu gra działa bez moda. Ustawienia i projekty HUD
@@ -161,9 +164,7 @@ Własny wygląd menu to **funkcja eksperymentalna** — domyślnie wyłączona (
 dopóki nie zostanie dopracowana. Po włączeniu zakładka **Menu** wybiera rodzaj wyglądu:
 
 - **Menu moda** — nowe ekrany z kafelkami, tabelami i okienkami: menu główne, zawody, trening, gracze, rekordy,
-  statystyki, powtórki, skocznie graczy, ustawienia, wyniki i klasyfikacje, ekrany wczytywania oraz cała
-  **gra online** (lobby z listą turniejów, przyjaciół i użytkowników, turniej, poczekalnia, wyniki
-  i klasyfikacje z czatem). Opcje i działanie ekranów są jak w grze — zmienia się tylko wygląd.
+  statystyki, powtórki, skocznie graczy, ustawienia, wyniki i klasyfikacje oraz ekrany wczytywania. Opcje i działanie ekranów są jak w grze — zmienia się tylko wygląd.
   Tabele odwzorowują kolumny gry (z wyróżnieniem podium i pierwszej dziesiątki), a znaczniki rekordów
   przy odległościach (WR, NR, PB) przełączają się jak w grze.
 - **Menu gry – własne tła i czcionka** — oryginalne ekrany DSJ4 z Twoimi tłami i czcionką.
@@ -334,19 +335,18 @@ Zakładka **Statystyki** w launcherze to historia Twoich zawodów:
 
 ## Gra online
 
-Gdy w modzie działa wiatr z przelicznikami albo własny styl lotu, **gra online jest zablokowana** —
-także w standardowym menu gry. Próba wejścia do gry online zamyka grę z komunikatem, że najpierw trzeba
-wyłączyć te funkcje w launcherze.
+Od wersji 1.7.2 z włączonym modem gra **nie łączy się z siecią**. Z menu gry, zwykłego i własnego, znikają:
 
-Gdy są wyłączone, w grze online mod i tak sam wyłącza wszystko, co wpływa na skok:
+- **Gra online**,
+- **Globalne rekordy skoczni** oraz wysyłanie i pobieranie rekordów,
+- **pobieranie skoczni** i danych graczy CPU na ekranie *Skocznie graczy*.
 
-- zasady wiatru i belki, przeliczniki, jury i korytarz,
-- styl lotu (skoczkowie mają sylwetkę z gry),
-- własne limity wiatru — wracają oryginalne wartości gry.
+Skocznie, które już masz, i cała gra offline działają jak dotąd.
 
-Działa to niezależnie od ustawień launchera — także gdy ktoś przełączy opcje w trakcie gry online — i także
-przy wyłączonym menu moda. Zostaje tylko wygląd: HUD i menu. W `DSJ4Mod\dsj4mod.log` widać początek i koniec
-sesji online.
+**Chcesz zagrać online?** Wyłącz moda głównym przełącznikiem w zakładce *Mod* i uruchom grę ponownie — gra działa wtedy
+dokładnie jak bez moda.
+
+Zakładka *Online* w launcherze (wyniki i turnieje, ekipy) działa bez zmian.
 
 ## Licencja
 
