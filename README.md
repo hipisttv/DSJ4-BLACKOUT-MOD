@@ -76,9 +76,9 @@ Zakładka **Mod** włącza i wyłącza cały mod i każdą jego część osobno:
 Wszystko mieści się na jednym ekranie — stąd uruchomisz też grę, edytor HUD i otworzysz folder moda. W trakcie gry online przełączniki stylu lotu
 oraz wiatru i belki są zablokowane (patrz [Gra online](#gra-online)).
 
-**Aktualizacje.** Launcher przy starcie sprawdza, czy na GitHubie jest nowsza wersja moda, i pokazuje pasek
-z przyciskiem do pobrania instalatora i listą zmian (wersję można pominąć). W zakładce *Mod* jest też
-*Sprawdź teraz*.
+**Aktualizacje.** Launcher przy starcie sprawdza, czy na GitHubie jest nowsza wersja moda. Od wersji 1.7.1.1 aktualizacja
+jest wymagana: launcher poprosi o nią przed dalszym używaniem, a do tego czasu gra działa bez moda. Ustawienia i projekty HUD
+zostają. Bez internetu launcher i mod działają normalnie.
 
 ## HUD transmisji i edytor HUD
 
