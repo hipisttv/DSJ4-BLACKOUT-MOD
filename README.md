@@ -4,7 +4,7 @@
 
 > [!IMPORTANT]
 > # ✅ Działa na grze 1.13.2 i 1.13.1
-> **DSJ4 BLACKOUT MOD 1.7.1 działa zarówno na najnowszej wersji gry 1.13.2, jak i na 1.13.1.**
+> **DSJ4 BLACKOUT MOD 1.7.1.1 działa zarówno na najnowszej wersji gry 1.13.2, jak i na 1.13.1.**
 > Nie musisz nic zmieniać ani cofać gry — zainstaluj mod na tej wersji, którą masz.
 
 Nieoficjalny mod do **Deluxe Ski Jump 4** (wersja gry 1.13.2, 1.13.1 i 1.13.0; dla 1.12.3 - mod 1.3.5.1): telewizyjny HUD z własnym edytorem, nowe menu
