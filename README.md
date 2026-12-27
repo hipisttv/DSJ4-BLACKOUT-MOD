@@ -4,18 +4,21 @@
 
 > [!IMPORTANT]
 > # ✅ Działa na grze 1.13.2 i 1.13.1
-> **DSJ4 BLACKOUT MOD 1.7.2 działa zarówno na najnowszej wersji gry 1.13.2, jak i na 1.13.1.**
+> **DSJ4 BLACKOUT MOD 2.0.0 działa zarówno na najnowszej wersji gry 1.13.2, jak i na 1.13.1.**
 > Nie musisz nic zmieniać ani cofać gry — zainstaluj mod na tej wersji, którą masz.
 
 Nieoficjalny mod do **Deluxe Ski Jump 4** (wersja gry 1.13.2, 1.13.1 i 1.13.0): telewizyjny HUD z własnym edytorem, nowe menu,
 własny styl lotu skoczków, zasady wiatru i belki jak w Pucharze Świata, własna tablica
 na belce, paczki tekstur z cyfrowymi bandami reklamowymi, intro wideo, powtórka TV i kamera swobodna, komentarz dźwiękowy,
-rekordy życiowe i pełne statystyki zawodów. Każdą część włączasz i wyłączasz osobno w launcherze.
+rekordy życiowe, pełne statystyki zawodów, ceremonia na podium i osobny program z trybem menedżerskim. Każdą część włączasz i wyłączasz osobno w launcherze.
 
 > [!WARNING]
 > **Od wersji 1.7.2 z włączonym modem gra nie ma trybu online** (szczegóły: [Gra online](#gra-online)).
 
 Mod nie zawiera plików gry — potrzebna jest Twoja kopia DSJ4.
+
+> [!TIP]
+> **Nowość w 2.0.0: [DSJ4 BLACKOUT MANAGER](#dsj4-blackout-manager)** — tryb menedżerski w skokach narciarskich, instalowany razem z modem.
 
 **[Pobierz najnowszą wersję](../../releases/latest)**
 
@@ -23,6 +26,7 @@ Mod nie zawiera plików gry — potrzebna jest Twoja kopia DSJ4.
 
 - [Instalacja](#instalacja)
 - [Launcher](#launcher)
+- [DSJ4 BLACKOUT MANAGER](#dsj4-blackout-manager)
 - [HUD transmisji i edytor HUD](#hud-transmisji-i-edytor-hud)
 - [Menu moda](#menu-moda)
 - [Styl lotu](#styl-lotu)
@@ -31,6 +35,7 @@ Mod nie zawiera plików gry — potrzebna jest Twoja kopia DSJ4.
 - [Wiatr i belka](#wiatr-i-belka)
 - [Intro wideo](#intro-wideo)
 - [Kamera i powtórka](#kamera-i-powtórka)
+- [Podium](#podium)
 - [Tryb nauki](#tryb-nauki)
 - [Dźwięki](#dźwięki)
 - [Statystyki](#statystyki)
@@ -79,9 +84,22 @@ Zakładka **Mod** włącza i wyłącza cały mod i każdą jego część osobno:
 Wszystko mieści się na jednym ekranie — stąd uruchomisz też grę, edytor HUD i otworzysz folder moda. Z włączonym modem
 gra nie ma trybu online (patrz [Gra online](#gra-online)).
 
-**Aktualizacje.** Launcher przy starcie sprawdza, czy na GitHubie jest nowsza wersja moda. Od wersji 1.7.1.1 aktualizacja
-jest wymagana: launcher poprosi o nią przed dalszym używaniem, a do tego czasu gra działa bez moda. Ustawienia i projekty HUD
-zostają. Bez internetu launcher i mod działają normalnie.
+**Aktualizacje.** Launcher przy starcie sprawdza, czy na GitHubie jest nowsza wersja moda, i tylko o niej informuje.
+Możesz zaktualizować od razu albo odłożyć to przyciskiem *Później*. Ustawienia i projekty HUD zostają. Bez internetu launcher
+i mod działają normalnie.
+
+## DSJ4 BLACKOUT MANAGER
+
+Osobny program instalowany razem z modem: tryb menedżerski w skokach narciarskich.
+
+- **Twoja kadra** — prowadzisz jedną wybraną reprezentację: powołania, treningi, tunel aerodynamiczny, sprzęt, sztab, finanse,
+  zarząd, media i kibice.
+- **Prawdziwi skoczkowie i trenerzy** — kariera startuje wiosną 2026, a kalendarz obejmuje Letnie Grand Prix i zimę.
+- **Konkursy** — symulujesz je albo sam oddajesz skoki swoich zawodników w DSJ4. Z gniazda trenerskiego puszczasz ich
+  chorągiewką.
+- **Historia** — archiwum wyników od pierwszych igrzysk ze skokami i rekordy skoczni, osobno zimowe i letnie.
+
+**Pierwsze uruchomienie.** Najpierw uruchom raz grę z modem, potem managera: przyciskiem w launcherze albo skrótem.
 
 ## HUD transmisji i edytor HUD
 
@@ -280,6 +298,11 @@ W grze online wszystkie są wyłączone.
 - **Po skoku** zawodnik odpina narty, bierze je na bark i schodzi.
 
 W edytorze HUD sceny *Prezentacje* i *Powtórka TV* mają własne elementy na ekranie.
+
+## Podium
+
+Ceremonia dekoracji pod klawiszem **P**: kurtki reprezentacji, medale, puchary i statuetki, kwiaty, hymn i flagi. Ustawienia są
+w zakładce *Podium* w launcherze.
 
 ## Tryb nauki
 
