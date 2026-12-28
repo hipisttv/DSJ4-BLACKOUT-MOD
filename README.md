@@ -4,7 +4,7 @@
 
 > [!IMPORTANT]
 > # ✅ Działa na grze 1.13.2 i 1.13.1
-> **DSJ4 BLACKOUT MOD 2.0.1 działa zarówno na najnowszej wersji gry 1.13.2, jak i na 1.13.1.**
+> **DSJ4 BLACKOUT MOD 2.1.0 działa zarówno na najnowszej wersji gry 1.13.2, jak i na 1.13.1.**
 > Nie musisz nic zmieniać ani cofać gry — zainstaluj mod na tej wersji, którą masz.
 
 Nieoficjalny mod do **Deluxe Ski Jump 4** (wersja gry 1.13.2, 1.13.1 i 1.13.0): telewizyjny HUD z własnym edytorem, nowe menu,
@@ -18,7 +18,7 @@ rekordy życiowe, pełne statystyki zawodów, ceremonia na podium i osobny progr
 Mod nie zawiera plików gry — potrzebna jest Twoja kopia DSJ4.
 
 > [!TIP]
-> **Nowość w 2.0.0: [DSJ4 BLACKOUT MANAGER](#dsj4-blackout-manager)** — tryb menedżerski w skokach narciarskich, instalowany razem z modem.
+> **Nowość w 2.1.0:** duża aktualizacja [DSJ4 BLACKOUT MANAGER](#dsj4-blackout-manager) i nowe postacie na podium.
 
 **[Pobierz najnowszą wersję](../../releases/latest)**
 
@@ -94,6 +94,10 @@ Osobny program instalowany razem z modem: tryb menedżerski w skokach narciarski
 
 - **Twoja kadra** — prowadzisz jedną wybraną reprezentację: powołania, treningi, tunel aerodynamiczny, sprzęt, sztab, finanse,
   zarząd, media i kibice.
+- **Składy i kwoty** — zgłaszasz skład na każdy wyjazd, a kwoty startowe, grupa krajowa i kwalifikacja olimpijska liczą się
+  według zasad FIS.
+- **Zdrowie** — kontuzje, zagrożeni zawodnicy i powroty do skakania.
+- **Świat skoków** — ekran każdego kraju, rekordy życiowe i krajowe, rynek pracy trenerów, galeria trofeów.
 - **Prawdziwi skoczkowie i trenerzy** — kariera startuje wiosną 2026, a kalendarz obejmuje Letnie Grand Prix i zimę.
 - **Konkursy** — symulujesz je albo sam oddajesz skoki swoich zawodników w DSJ4. Z gniazda trenerskiego puszczasz ich
   chorągiewką.
